@@ -116,16 +116,6 @@ cd Problem_3
 
 ---
 
-## How I’d improve this (if extending beyond the class)
-
-If I were turning this into a more production-ready bioinformatics utility, I would:
-- Add input validation (gene sizes, file format edge cases) and safer memory bounds
-- Remove fixed-size assumptions (`GENE_ARRAY_SIZE`, `GENE_SIZE`) in favor of dynamic growth
-- Improve output interpretability (emit tetranucleotide labels like `ACGT, ...` alongside values)
-- Add benchmarking scripts + plots and document performance results
-
----
-
 ## Author
 
 **LacsJP27** — School project for Parallel & Distributed/Performance-oriented programming coursework.
